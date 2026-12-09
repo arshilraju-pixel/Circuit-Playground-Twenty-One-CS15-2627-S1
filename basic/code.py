@@ -24,10 +24,9 @@ def play_round():
     player_total = 0
     dealer_total = 0
 
-    print("======================")
-    print("CIRCUIT PLAYGROUND")
-    print("    TWENTY-ONE    ")
-    print("======================")
+    print("-------------------------------")
+    print("CIRCUIT PLAYGROUND TWENTY-ONE")
+    print("-------------------------------")
     print("Your starting total:", player_total)
     print("Press Button A to HIT")
     print("Press Button B to STAY")
@@ -43,11 +42,11 @@ def play_round():
             print("Your total:", player_total)
 
             if player_total > 21:
-                print("BUST! You lose this round.")
+                print("YOU LOSE!")
                 break
 
             elif player_total == 21:
-                print("EXACTLY 21! YOU WIN!")
+                print("YOU WIN!")
                 score += 2
                 break
 
@@ -66,7 +65,7 @@ def play_round():
 
             time.sleep(1)
         if dealer_total > 21:
-            print("Dealer busts! You win!")
+            print("Dealer Loses! You win!")
             score += 1
 
         elif player_total > dealer_total:
