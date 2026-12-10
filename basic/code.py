@@ -78,7 +78,7 @@ def play_round():
         else:
             print("It's a tie!")
 
-    print("====== ROUND RESULTS ======")
+    print("====== RESULTS ======")
     print("Your total:", player_total)
     print("Dealer total:", dealer_total)
     print("Your score:", score)

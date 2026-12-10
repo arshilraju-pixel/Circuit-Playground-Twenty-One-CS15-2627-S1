@@ -153,7 +153,7 @@ def play_round():
             print("It's a tie!")
 
     # Display final results
-    print("====== ROUND RESULTS ======")
+    print("====== RESULTS ======")
 
     print("Your cards:", player_hand)
     print("Your total:", player_total)
